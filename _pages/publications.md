@@ -54,9 +54,9 @@ Moscow: Moscow University Press, 264-271 (2011)
 --- 
 
 ## <a name="PUB" style="color: rgb(5,127,176);">Peer-Reviewed Publications
-* **Supermassive Black Holes: Modelling Strongly and Weakly Magnetised Misaligned Accretion Disks**
-Joshua S Stanway , Cora Prather , Derek Ward-Thompson , Timothy J Walton , Brett Patterson , Hyerin Cho (조혜린) , Vedant Dhruv
-Monthly Notices of the Royal Astronomical Society, *accepted for publication* (2026)
+* **Supermassive Black Holes: Modelling Strongly and Weakly Magnetised Misaligned Accretion Disks**  
+Joshua S Stanway , Cora Prather , Derek Ward-Thompson , Timothy J Walton , Brett Patterson , Hyerin Cho (조혜린) , Vedant Dhruv  
+Monthly Notices of the Royal Astronomical Society, *accepted for publication* (2026)  
 [DOI](https://doi.org/10.1093/mnras/stag2265){:.btn--research}
 [arXiv](https://arxiv.org/abs/2605.27334){:.btn--research}
 * **New estimates of the spin and accretion rate of the black hole M87\***  
